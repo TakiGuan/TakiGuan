@@ -12,7 +12,6 @@
     <circle cx="1045" cy="420" r="310" fill="none" stroke="#263532" stroke-width="2"/>
     <circle cx="1045" cy="420" r="268" fill="none" stroke="#263532" stroke-width="18" opacity=".65"/>
     <text x="64" y="70" fill="#aeb9b1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15" letter-spacing="3">TAKIGUAN / PROFILE</text>
-    <circle cx="1110" cy="64" r="6" fill="#8fc6b2"/><text x="1130" y="70" fill="#cdd3d0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14" text-anchor="end">evidence-led systems</text>
     <text x="64" y="170" fill="#f7f0e4" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="70" font-weight="750" letter-spacing="-4">Cloud systems,</text>
     <text x="64" y="242" fill="#f0a15b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="70" font-weight="750" letter-spacing="-4">made observable.</text>
     <text x="68" y="292" fill="#d7d5cc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="20">Industrial IoT reliability · edge-to-cloud operations · practical automation</text>

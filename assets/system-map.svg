@@ -1,18 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Edge-to-service reliability path</title>
-  <desc id="desc">A five-stage diagram: devices, transport, processing, storage and service.</desc>
-  <defs><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f0a15b"/><stop offset=".55" stop-color="#8fc6b2"/><stop offset="1" stop-color="#7eb4d5"/></linearGradient></defs>
-  <rect width="1200" height="300" rx="22" fill="#171c1d"/><rect x="1" y="1" width="1198" height="298" rx="21" fill="none" stroke="#303b39"/>
-  <text x="48" y="52" fill="#f7f0e4" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="21" font-weight="650">From edge data to a reliable service</text>
-  <text x="1152" y="52" fill="#aeb5b0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" text-anchor="end">runtime evidence / not just dashboards</text>
-  <path d="M104 150H1096" stroke="#45524f" stroke-width="2" stroke-dasharray="6 10"/><path d="M104 150H1096" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
-  <g font-family="system-ui,-apple-system,Segoe UI,sans-serif" text-anchor="middle">
-    <g fill="#202827" stroke="#f0a15b" stroke-width="2"><rect x="54" y="104" width="140" height="88" rx="14"/><circle cx="124" cy="140" r="14"/><path d="M108 168h32" fill="none"/></g>
-    <g fill="#202827" stroke="#e5a86e" stroke-width="2"><rect x="274" y="104" width="140" height="88" rx="14"/><path d="M310 150h68M344 130v40" fill="none"/></g>
-    <g fill="#202827" stroke="#8fc6b2" stroke-width="2"><rect x="494" y="104" width="140" height="88" rx="14"/><path d="M528 165h72M528 147h54M528 129h34" fill="none"/></g>
-    <g fill="#202827" stroke="#79b09e" stroke-width="2"><rect x="714" y="104" width="140" height="88" rx="14"/><path d="M748 165h72M748 147h54M748 129h34" fill="none"/></g>
-    <g fill="#202827" stroke="#7eb4d5" stroke-width="2"><rect x="934" y="104" width="212" height="88" rx="14"/><path d="M968 165h144M968 147h100M968 129h55" fill="none"/></g>
-    <g fill="#ede7da" font-size="14"><text x="124" y="226">devices</text><text x="344" y="226">transport</text><text x="564" y="226">processing</text><text x="784" y="226">storage</text><text x="1040" y="226">service</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 252" role="img" aria-labelledby="title desc">
+  <title id="title">From edge data to a reliable service</title>
+  <desc id="desc">A left-to-right data flow through devices, transport, processing, storage, and service.</desc>
+  <style>
+    @media (max-width: 500px) {
+      .diagram-title { font-size: 43px }
+      .stage-labels { font-size: 37px }
+    }
+  </style>
+  <rect width="1200" height="252" rx="22" fill="#171c1d"/>
+  <rect x="1" y="1" width="1198" height="250" rx="21" fill="none" stroke="#303b39"/>
+  <text class="diagram-title" x="48" y="56" fill="#f7f0e4" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="27" font-weight="650">From edge data to a reliable service</text>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M177 139h120m-10-8 10 8-10 8 M413 139h120m-10-8 10 8-10 8 M649 139h120m-10-8 10 8-10 8 M885 139h120m-10-8 10 8-10 8" stroke="#718e85" stroke-width="2.5"/>
+
+    <g transform="translate(128 139)" stroke="#f0a15b" stroke-width="3">
+      <rect x="-27" y="-23" width="54" height="46" rx="8"/>
+      <path d="M-17 1h8l5-10 8 20 5-10h8"/>
+    </g>
+    <g transform="translate(364 139)" stroke="#e5a86e" stroke-width="3">
+      <circle cx="-22" cy="18" r="6"/>
+      <circle cx="22" cy="-18" r="6"/>
+      <path d="M-16 18h5a11 11 0 0 0 11-11V-7a11 11 0 0 1 11-11h5"/>
+    </g>
+    <g transform="translate(600 139)" stroke="#8fc6b2" stroke-width="3">
+      <path d="M-24-15h13m12 0h23 M-24 0H6m12 0h6 M-24 15h8m12 0h28"/>
+      <circle cx="-5" cy="-15" r="6"/>
+      <circle cx="12" r="6"/>
+      <circle cx="-10" cy="15" r="6"/>
+    </g>
+    <g transform="translate(836 139)" stroke="#8fc6b2" stroke-width="3">
+      <ellipse cy="-17" rx="24" ry="8"/>
+      <path d="M-24-17v34c0 4 11 8 24 8s24-4 24-8v-34 M-24 0c0 4 11 8 24 8s24-4 24-8"/>
+    </g>
+    <g transform="translate(1072 139)" stroke="#7eb4d5" stroke-width="3">
+      <rect x="-28" y="-22" width="56" height="44" rx="7"/>
+      <path d="M-28-9h56M-9 7l6 6L9 1"/>
+      <path d="M-19-15h2"/>
+    </g>
   </g>
-  <g font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" fill="#aeb5b0"><rect x="50" y="260" width="9" height="9" rx="2" fill="#f0a15b"/><text x="66" y="269">source signals</text><rect x="190" y="260" width="9" height="9" rx="2" fill="#8fc6b2"/><text x="206" y="269">data path</text><rect x="300" y="260" width="9" height="9" rx="2" fill="#7eb4d5"/><text x="316" y="269">user-facing reliability</text></g>
+
+  <g class="stage-labels" fill="#ede7da" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="550" text-anchor="middle">
+    <text x="128" y="210">Devices</text>
+    <text x="364" y="210">Transport</text>
+    <text x="600" y="210">Processing</text>
+    <text x="836" y="210">Storage</text>
+    <text x="1072" y="210">Service</text>
+  </g>
 </svg>
