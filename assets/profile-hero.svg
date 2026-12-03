@@ -5,23 +5,26 @@
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#151a1b"/><stop offset="1" stop-color="#0d1011"/></linearGradient>
     <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f0a15b"/><stop offset=".52" stop-color="#8fc6b2"/><stop offset="1" stop-color="#7eb4d5"/></linearGradient>
     <filter id="glow"><feGaussianBlur stdDeviation="6" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="hero-corners"><rect width="1200" height="460" rx="24"/></clipPath>
   </defs>
-  <rect width="1200" height="460" rx="24" fill="url(#bg)"/>
-  <path d="M0 1h1200v458H0z" fill="none" stroke="#33403e"/>
-  <circle cx="1045" cy="420" r="310" fill="none" stroke="#263532" stroke-width="2"/>
-  <circle cx="1045" cy="420" r="268" fill="none" stroke="#263532" stroke-width="18" opacity=".65"/>
-  <text x="64" y="70" fill="#aeb9b1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15" letter-spacing="3">TAKIGUAN / PROFILE</text>
-  <circle cx="1110" cy="64" r="6" fill="#8fc6b2"/><text x="1130" y="70" fill="#cdd3d0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14" text-anchor="end">evidence-led systems</text>
-  <text x="64" y="170" fill="#f7f0e4" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="70" font-weight="750" letter-spacing="-4">Cloud systems,</text>
-  <text x="64" y="242" fill="#f0a15b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="70" font-weight="750" letter-spacing="-4">made observable.</text>
-  <text x="68" y="292" fill="#d7d5cc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="20">Industrial IoT reliability · edge-to-cloud operations · practical automation</text>
-  <g font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14">
-    <g fill="#151a1b" stroke="#46514f"><rect x="66" y="336" width="124" height="40" rx="20"/><rect x="202" y="336" width="182" height="40" rx="20"/><rect x="396" y="336" width="122" height="40" rx="20"/><rect x="530" y="336" width="164" height="40" rx="20"/></g>
-    <g fill="#d2d5cd"><text x="128" y="362" text-anchor="middle">Azure / AKS</text><text x="293" y="362" text-anchor="middle">OpenShift / IoT Edge</text><text x="457" y="362" text-anchor="middle">KQL / Python</text><text x="612" y="362" text-anchor="middle">Reverse engineering</text></g>
+  <g clip-path="url(#hero-corners)">
+    <rect width="1200" height="460" fill="url(#bg)"/>
+    <circle cx="1045" cy="420" r="310" fill="none" stroke="#263532" stroke-width="2"/>
+    <circle cx="1045" cy="420" r="268" fill="none" stroke="#263532" stroke-width="18" opacity=".65"/>
+    <text x="64" y="70" fill="#aeb9b1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15" letter-spacing="3">TAKIGUAN / PROFILE</text>
+    <circle cx="1110" cy="64" r="6" fill="#8fc6b2"/><text x="1130" y="70" fill="#cdd3d0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14" text-anchor="end">evidence-led systems</text>
+    <text x="64" y="170" fill="#f7f0e4" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="70" font-weight="750" letter-spacing="-4">Cloud systems,</text>
+    <text x="64" y="242" fill="#f0a15b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="70" font-weight="750" letter-spacing="-4">made observable.</text>
+    <text x="68" y="292" fill="#d7d5cc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="20">Industrial IoT reliability · edge-to-cloud operations · practical automation</text>
+    <g font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14">
+      <g fill="#151a1b" stroke="#46514f"><rect x="66" y="336" width="124" height="40" rx="20"/><rect x="202" y="336" width="182" height="40" rx="20"/><rect x="396" y="336" width="122" height="40" rx="20"/><rect x="530" y="336" width="164" height="40" rx="20"/></g>
+      <g fill="#d2d5cd"><text x="128" y="362" text-anchor="middle">Azure / AKS</text><text x="293" y="362" text-anchor="middle">OpenShift / IoT Edge</text><text x="457" y="362" text-anchor="middle">KQL / Python</text><text x="612" y="362" text-anchor="middle">Reverse engineering</text></g>
+    </g>
+    <path d="M790 345 C860 345 862 188 940 188 S1015 345 1080 345 1120 255 1152 255" fill="none" stroke="#41504b" stroke-width="2" stroke-dasharray="5 9"/>
+    <path d="M790 345 C860 345 862 188 940 188 S1015 345 1080 345 1120 255 1152 255" fill="none" stroke="url(#signal)" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
+    <g fill="#111617" stroke-width="3"><circle cx="790" cy="345" r="15" stroke="#f0a15b"/><circle cx="940" cy="188" r="15" stroke="#f0a15b"/><circle cx="1080" cy="345" r="15" stroke="#8fc6b2"/><circle cx="1152" cy="255" r="15" stroke="#7eb4d5"/></g>
+    <g fill="#d8ddd6" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" text-anchor="middle"><text x="790" y="382">EDGE</text><text x="940" y="160">INGEST</text><text x="1080" y="382">OBSERVE</text><text x="1152" y="229">TRUST</text></g>
+    <g fill="#f0a15b"><circle cx="845" cy="315" r="4"/><circle cx="890" cy="220" r="4"/></g><g fill="#8fc6b2"><circle cx="1000" cy="220" r="4"/><circle cx="1030" cy="310" r="4"/></g>
+    <rect x=".5" y=".5" width="1199" height="459" rx="23.5" fill="none" stroke="#33403e"/>
   </g>
-  <path d="M790 345 C860 345 862 188 940 188 S1015 345 1080 345 1120 255 1152 255" fill="none" stroke="#41504b" stroke-width="2" stroke-dasharray="5 9"/>
-  <path d="M790 345 C860 345 862 188 940 188 S1015 345 1080 345 1120 255 1152 255" fill="none" stroke="url(#signal)" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
-  <g fill="#111617" stroke-width="3"><circle cx="790" cy="345" r="15" stroke="#f0a15b"/><circle cx="940" cy="188" r="15" stroke="#f0a15b"/><circle cx="1080" cy="345" r="15" stroke="#8fc6b2"/><circle cx="1152" cy="255" r="15" stroke="#7eb4d5"/></g>
-  <g fill="#d8ddd6" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" text-anchor="middle"><text x="790" y="382">EDGE</text><text x="940" y="160">INGEST</text><text x="1080" y="382">OBSERVE</text><text x="1152" y="229">TRUST</text></g>
-  <g fill="#f0a15b"><circle cx="845" cy="315" r="4"/><circle cx="890" cy="220" r="4"/></g><g fill="#8fc6b2"><circle cx="1000" cy="220" r="4"/><circle cx="1030" cy="310" r="4"/></g>
 </svg>
