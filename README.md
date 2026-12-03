@@ -1,27 +1,20 @@
-<!--
-**TakiGuan/TakiGuan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./assets/profile-hero.svg" alt="Cloud systems, made observable. Industrial IoT reliability, edge-to-cloud operations, and practical automation." width="100%">
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="./assets/system-map.svg" alt="Edge-to-service reliability path: devices, transport, processing, storage, and service." width="100%">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <strong>Azure · AKS · OpenShift · IoT Edge · KQL · Python · PowerShell</strong>
+</p>
 
-### `Technology`
-![HTML5](https://img.shields.io/badge/-HTML5-%23E44D27?style=for-the-badge&logo=html5&logoColor=ffffff)
-![CSS3](https://img.shields.io/badge/-CSS3-%231572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=for-the-badge&logo=javascript&logoColor=000000&labelColor=%23F7DF1C&color=%23FFCE5A)
-![Vue.js](https://img.shields.io/badge/-Vue.js-%232c3e50?style=for-the-badge&logo=Vue.js)
-![Node](https://img.shields.io/badge/-NodeJS-%23F05032?style=for-the-badge&logo=Node.js&logoColor=%23ffffff)
-![Webpack](https://img.shields.io/badge/-Webpack-%232C3A42?style=for-the-badge&logo=webpack)
-![Git](https://img.shields.io/badge/-Git-%23F05032?style=for-the-badge&logo=git&logoColor=%23ffffff)
-![TypeScript](https://img.shields.io/badge/-TypeScript-%23031d30?style=for-the-badge&logo=typescript)
+<p align="center">
+  Start with evidence. Trace the path. Verify the outcome.
+</p>
 
-### `Github`
-![](https://github-readme-stats.vercel.app/api?username=TakiGuan&count_private=true&show_icons=true&theme=onedark)
+<p align="center">
+  Cloud and edge operations · Industrial IoT · Reliability · Automation<br>
+  Reverse engineering and CTFs, with an interest in binaries, Python bytecode, and API behavior.
+</p>
